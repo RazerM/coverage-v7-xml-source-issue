@@ -1,0 +1,5 @@
+[tool.coverage.run]
+source = ["mypkg", "tests/"]
+
+[tool.coverage.xml]
+output = "reports/coverage-v6.xml"

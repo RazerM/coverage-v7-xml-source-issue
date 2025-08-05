@@ -1,0 +1,6 @@
+[tool.coverage.run]
+source = ["mypkg", "tests/"]
+relative_files = true
+
+[tool.coverage.xml]
+output = "reports/coverage-v6-rel.xml"

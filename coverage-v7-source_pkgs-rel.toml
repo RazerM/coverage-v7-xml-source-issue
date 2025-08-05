@@ -1,0 +1,7 @@
+[tool.coverage.run]
+source_pkgs = ["mypkg"]
+source_dirs = ["tests/"]
+relative_files = true
+
+[tool.coverage.xml]
+output = "reports/coverage-v7-source_pkgs-rel.xml"
